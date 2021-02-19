@@ -61,18 +61,3 @@ Il tifoso sceglie il torneo a cui è interessato.
 Il sistema mostra tutte le informazioni relative a quel torneo.
 Il tifoso visualizza ciò che gli interessa.
 Il tifoso esce dal sistema quando ha terminato le sue attività.
- Pages 11
-Find a Page…
-Home
-Architettura
-Casi d'uso
-Database
-Glossario
-Istruzioni
-Modello di dominio
-Progetto
-Requisiti
-Strumenti
-Visione
-Clone this wiki locally
-https://github.com/IngSW-unipv/Progetto-K20.wiki.git
